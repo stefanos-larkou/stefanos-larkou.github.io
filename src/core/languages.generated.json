@@ -35,20 +35,20 @@
     ],
     "dinopedia": [
         {
-            "name": "C#",
-            "share": 41.9
+            "name": "TypeScript",
+            "share": 43.3
         },
         {
-            "name": "TypeScript",
-            "share": 41.9
+            "name": "C#",
+            "share": 40.3
         },
         {
             "name": "SCSS",
-            "share": 7.6
+            "share": 7.7
         },
         {
             "name": "HTML",
-            "share": 7.6
+            "share": 7.7
         },
         {
             "name": "Other",
